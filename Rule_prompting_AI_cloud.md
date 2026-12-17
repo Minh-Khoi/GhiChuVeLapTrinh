@@ -44,7 +44,7 @@ Phân bổ đúng tác vụ vào đúng công cụ để không lãng phí hạn
 
 ## Bảng Kiểm Nhanh Trước Khi Gửi Prompt (Checklist 5 Giây)
 
-- [ ] **Dữ liệu đã được tóm tắt chưa?** *(Không đính kèm file lớn; không dán quá ~50 dòng text thô).*
-- [ ] **Phiên chat này có đang quá dài không?** *(Nếu đã qua 4 – 5 lượt cho vấn đề cũ $\rightarrow$ mở New Chat).*
-- [ ] **Yêu cầu đã đủ rõ để giải quyết gọn trong 1 lượt chưa?** *(Tránh hỏi chung chung gây phát sinh nhiều vòng hỏi lại).*
-- [ ] **Tác vụ này có thực sự cần đến Cloud không?** *(Nếu chỉ là cú pháp cơ bản $\rightarrow$ đẩy về Local LLM).*
+- [ ] **Dữ liệu đã được tóm tắt chưa?** *(Không đính kèm file lớn; không dán quá ~50 dòng text thô).*                         **=> Rút gọn file**
+- [ ] **Phiên chat này có đang quá dài không?** *(Nếu đã qua 4 – 5 lượt cho vấn đề cũ => mở New Chat).*            **=> Tóm tắt Session**
+- [ ] **Yêu cầu đã đủ rõ để giải quyết gọn trong 1 lượt chưa?** *(Tránh hỏi chung chung gây phát sinh nhiều vòng hỏi lại).*   **=> Chuẩn hóa prompt**
+- [ ] **Tác vụ này có thực sự cần đến Cloud không?** *(Nếu chỉ là cú pháp cơ bản => đẩy về Local LLM).*            **=> phân phối local**
